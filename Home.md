@@ -1,5 +1,6 @@
 Welcome to the localtags wiki!
 
+- [Vision](https://github.com/ahui2016/localtags/wiki/Vision) : 愿景
 - [Concept](https://github.com/ahui2016/localtags/wiki/Concept) : localtags 是什么，用来解决什么问题？
 - [About Tags](https://github.com/ahui2016/localtags/wiki/About-Tags) : 标签系统基本概念
 - [Tag Preview](https://github.com/ahui2016/localtags/wiki/Tag-Preview-(update:-2021-05-25)) : 标签预览
